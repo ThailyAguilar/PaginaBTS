@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BTS — Bangtan Sonyeondan</title>
+<link rel="stylesheet" href="estilos.css">
+<style>
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">BTS</div>
+  <div class="logo-sub">✦ Bangtan Sonyeondan ✦</div>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="biografia.html">Biografía</a>
+    <a href="discografia.html">Discografía</a>
+    <a href="conciertos.html">Conciertos</a>
+    <a href="tienda.html">Tienda</a>
+  </nav>
+</header>
+
+<section class="carousel-wrapper" id="carousel">
+  <div class="carousel-track" id="carouselTrack">
+    <div class="carousel-slide active">
+      <img src="bts.jpg" alt="BTS Grupo">
+      <div class="carousel-caption">
+        <h1>BTS</h1>
+        <p>Bangtan Sonyeondan · Desde 2013</p>
+      </div>
+    </div>
+    <div class="carousel-slide">
+      <img src="bts1.jpg" alt="BTS">
+      <div class="carousel-caption">
+        <h1>ARMY</h1>
+        <p>El fandom más unido del mundo</p>
+      </div>
+    </div>
+    <div class="carousel-slide">
+      <img src="bts2.jpg" alt="BTS">
+      <div class="carousel-caption">
+        <h1>Music</h1>
+        <p>Música que conecta almas</p>
+      </div>
+    </div>
+    <div class="carousel-slide">
+      <img src="bts3.jpg" alt="BTS">
+      <div class="carousel-caption">
+        <h1>Together</h1>
+        <p>Siete voces, un corazón</p>
+      </div>
+    </div>
+    <div class="carousel-slide">
+      <img src="banner.jpg" alt="BTS Banner">
+      <div class="carousel-caption">
+        <h1>Beyond</h1>
+        <p>The Scene · La escena continúa</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-btn prev" onclick="moveCarousel(-1)">&#8249;</button>
+  <button class="carousel-btn next" onclick="moveCarousel(1)">&#8250;</button>
+  <div class="carousel-dots" id="carouselDots"></div>
+</section>
+
+<div class="stats-bar">
+  <div class="stat-item"><span class="stat-num">7</span><span class="stat-label">Integrantes</span></div>
+  <div class="stat-item"><span class="stat-num">2013</span><span class="stat-label">Debut</span></div>
+  <div class="stat-item"><span class="stat-num">+70M</span><span class="stat-label">ARMY fans</span></div>
+  <div class="stat-item"><span class="stat-num">9</span><span class="stat-label">Álbumes</span></div>
+  <div class="stat-item"><span class="stat-num">5</span><span class="stat-label">World Tours</span></div>
+</div>
+
+<section class="video-section-moderno">
+    <p class="section-subtitle">Conócelos</p>
+    <h2 class="section-title">Presentación del Grupo</h2>
+    <div class="section-divider"></div>
+    
+    <div class="video-wrapper">
+        <div class="video-container-moderno">
+            <video id="btsVideo" loop playsinline poster="bts.jpg" controls>
+                <source src="video.mp4" type="video/mp4">
+                <source src="video.mov" type="video/mp4">
+                <source src="video.webm" type="video/webm">
+                Tu navegador no soporta la reproducción de videos.
+            </video>
+            
+            <button class="play-button-moderno" id="playPauseBtn">
+                <i class="fas fa-play"></i>
+            </button>
+            
+            <div class="video-quote-moderno">
+                "BTS · 7-1=0"
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="info-section">
+  <div style="text-align:center; margin-bottom: 50px;">
+    <p class="section-subtitle">¿Quiénes son?</p>
+    <h2 class="section-title">Sobre BTS</h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="info-grid">
+    <div class="info-card">
+      <span class="icon">🎤</span>
+      <h3>Origen</h3>
+      <p>Formados en Seúl, Corea del Sur, bajo Big Hit Entertainment (hoy HYBE). Debutaron el <strong>13 de junio de 2013</strong> con el sencillo "No More Dream".</p>
+    </div>
+    <div class="info-card">
+      <span class="icon">🌍</span>
+      <h3>Impacto Global</h3>
+      <p>Primer grupo de K-pop en hablar en la <strong>Asamblea General de la ONU</strong>, en Billboard Hot 100 con "Dynamite" y en ganar múltiples Grammy nominations.</p>
+    </div>
+    <div class="info-card">
+      <span class="icon">💜</span>
+      <h3>ARMY</h3>
+      <p>Su fandom oficial se llama <strong>ARMY</strong> (Adorable Representative M.C. for Youth). Son una de las comunidades más grandes y activas del planeta.</p>
+    </div>
+    <div class="info-card">
+      <span class="icon">🎵</span>
+      <h3>Estilo Musical</h3>
+      <p>Mezclan <strong>K-pop, hip-hop, R&amp;B, pop y EDM</strong>. Sus letras abordan la identidad, salud mental, amor propio y los sueños de la juventud.</p>
+    </div>
+    <div class="info-card">
+      <span class="icon">🏆</span>
+      <h3>Reconocimientos</h3>
+      <p>Han ganado más de <strong>500 premios</strong> internacionales incluyendo Billboard Music Awards, AMAs y Melon Music Awards.</p>
+    </div>
+    <div class="info-card">
+      <span class="icon">✨</span>
+      <h3>Mensaje</h3>
+      <p>Su filosofía es el <strong>amor propio</strong>: "Love Yourself". Inspiran a millones de personas a quererse tal como son a través de su música.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">BTS</div>
+  <div class="footer-links">
+    <a href="index.html">Inicio</a>
+    <a href="biografia.html">Biografía</a>
+    <a href="discografia.html">Discografía</a>
+    <a href="conciertos.html">Conciertos</a>
+    <a href="tienda.html">Tienda</a>
+  </div>
+  <p class="copy">Hecho por Thaily Zaihan Aguilar Medina · Para ARMY </p>
+</footer>
+
+<script>
+  let current = 0;
+  const track = document.getElementById('carouselTrack');
+  const slides = document.querySelectorAll('.carousel-slide');
+  const dotsContainer = document.getElementById('carouselDots');
+  slides.forEach((_, i) => {
+    const dot = document.createElement('div');
+    dot.className = 'dot' + (i === 0 ? ' active' : '');
+    dot.onclick = () => goTo(i);
+    dotsContainer.appendChild(dot);
+  });
+  function goTo(n) {
+    slides[current].classList.remove('active');
+    current = (n + slides.length) % slides.length;
+    track.style.transform = 'translateX(-' + (current * 100) + '%)';
+    slides[current].classList.add('active');
+    document.querySelectorAll('.dot').forEach((d, i) => d.classList.toggle('active', i === current));
+  }
+  function moveCarousel(dir) { goTo(current + dir); }
+  setInterval(() => moveCarousel(1), 5000);
+</script>
+
+<script>
+    const video = document.getElementById('btsVideo');
+    const playBtn = document.getElementById('playPauseBtn');
+    
+    video.pause();
+    
+    playBtn.innerHTML = '<i class="fas fa-play"></i>';
+    
+    playBtn.addEventListener('click', function() {
+        if (video.paused) {
+            video.play();
+            playBtn.innerHTML = '<i class="fas fa-pause"></i>';
+        } else {
+            video.pause();
+            playBtn.innerHTML = '<i class="fas fa-play"></i>';
+        }
+    });
+    
+    video.addEventListener('ended', function() {
+        playBtn.innerHTML = '<i class="fas fa-play"></i>';
+    });
+    
+    video.addEventListener('pause', function() 
+    {
+        if (playBtn.innerHTML.includes('pause')) {
+            playBtn.innerHTML = '<i class="fas fa-play"></i>';
+        }
+    });
+    
+    video.addEventListener('play', function() {
+        if (playBtn.innerHTML.includes('play')) {
+            playBtn.innerHTML = '<i class="fas fa-pause"></i>';
+        }
+    });
+</script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</body>
+</html>
